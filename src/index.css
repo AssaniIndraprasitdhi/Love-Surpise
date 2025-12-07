@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.fade-slide {
+  animation: fadeSlideIn 0.6s ease-out;
+}
+
+@keyframes fadeSlideIn {
+  0% {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes balloon {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.animate-balloon {
+  animation: balloon 3s ease-in-out infinite;
+}
+
+.animate-balloon-2 {
+  animation: balloon 3s ease-in-out infinite;
+  animation-delay: 0.6s;
+}
+
+.heart-photo {
+  -webkit-clip-path: path("M50 92 C20 72 0 52 10 32 C20 10 40 10 50 25 C60 10 80 10 90 32 C100 52 80 72 50 92 Z");
+  clip-path: path("M50 92 C20 72 0 52 10 32 C20 10 40 10 50 25 C60 10 80 10 90 32 C100 52 80 72 50 92 Z");
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(20px) scale(0.8);
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-120px) scale(1.2);
+    opacity: 0;
+  }
+}
+
+.floating-heart {
+  animation: floatUp 3s ease-in-out infinite;
+}
